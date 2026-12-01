@@ -1,0 +1,15 @@
+Solana long-tail daily — 2026-12-01 🧵
+26/39 tracked tokens green in 24h · median +6.5% · $53.08M volume. Data by CoinGecko API.
+
+Top movers (liquidity ≥$10k):
+• WINSTON +2237.0% · liq $28,133
+• SICLA +422.0% · liq $101,067
+• GEEG +202.8% · liq $23,217
+• POIS +73.9% · liq $98,849
+
+New launches: 60 pools in 24h, most on pump-fun (55). Median launch liquidity $1,739.
+
+Rotation: PolitiFi leads categories at +41.2% (24h mcap).
+
+Full briefing with charts + methodology: witty-owl-29.github.io/longtail-daily
+Data by CoinGecko API · not financial advice.
