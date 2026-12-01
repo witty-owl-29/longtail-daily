@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "generated_at": "2026-12-01T16:51:34Z",
+ "generated_at": "2026-12-01T16:55:50Z",
  "sources": [
   "GeckoTerminal API (CoinGecko onchain data, keyless fallback)",
   "CoinGecko API",
@@ -13,14 +13,14 @@
   "active_cryptocurrencies": 21104
  },
  "breadth": {
-  "tokens": 39,
+  "tokens": 41,
   "advancers": 26,
-  "decliners": 12,
-  "flat": 1,
-  "advance_share": 66.66666666666666,
-  "median_change_24h": 6.451,
-  "total_liquidity_usd": 33825352.5587,
-  "total_volume_24h_usd": 53082155.93147833
+  "decliners": 15,
+  "flat": 0,
+  "advance_share": 63.41463414634146,
+  "median_change_24h": 6.415,
+  "total_liquidity_usd": 33822661.1557,
+  "total_volume_24h_usd": 53481592.39998983
  },
  "gainers": [
   {
@@ -30,26 +30,26 @@
    "base_token": "7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump",
    "base_symbol": "WINSTON",
    "base_name": "Winstoncoin",
-   "price_usd": 0.00010034995985608354,
-   "reserve_usd": 28132.5967,
-   "fdv_usd": 99198.4905009878,
+   "price_usd": 0.00010585636805538147,
+   "reserve_usd": 28772.1803,
+   "fdv_usd": 104518.891394206,
    "created_at": "2026-11-27T13:14:56Z",
-   "age_hours": 99.60917839888889,
+   "age_hours": 99.67892780222222,
    "price_change": {
-    "m5": -5.284,
-    "m15": -2.849,
-    "m30": -5.244,
-    "h1": -18.201,
-    "h6": -45.213,
-    "h24": 2236.975
+    "m5": 4.852,
+    "m15": -0.189,
+    "m30": 2.842,
+    "h1": -11.524,
+    "h6": -41.062,
+    "h24": 2407.771
    },
    "volume_usd": {
-    "m5": 758.2757184109,
-    "m15": 1478.3424641563,
-    "m30": 2799.1752741436,
-    "h1": 14189.6415753513,
-    "h6": 98301.9967091069,
-    "h24": 3210924.49692195
+    "m5": 642.2224017393,
+    "m15": 1800.2548716757,
+    "m30": 2763.3898583423,
+    "h1": 14819.7632708213,
+    "h6": 98777.7341748678,
+    "h24": 3211764.58486086
    }
   },
   {
@@ -59,26 +59,26 @@
    "base_token": "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump",
    "base_symbol": "SICLA",
    "base_name": "SI Claudia",
-   "price_usd": 0.0017738609149852915,
-   "reserve_usd": 101067.0568,
-   "fdv_usd": 1768887.68873016,
+   "price_usd": 0.001297912530090286,
+   "reserve_usd": 85872.9693,
+   "fdv_usd": 1299813.35816061,
    "created_at": "2026-12-01T03:42:02Z",
-   "age_hours": 13.158862608611111,
+   "age_hours": 13.229970444444445,
    "price_change": {
-    "m5": 7.766,
-    "m15": 3.592,
-    "m30": 7.378,
-    "h1": 13.007,
-    "h6": 166.181,
-    "h24": 421.969
+    "m5": -26.518,
+    "m15": -21.277,
+    "m30": -24.118,
+    "h1": -21.619,
+    "h6": 90.255,
+    "h24": 283.553
    },
    "volume_usd": {
-    "m5": 6945.0277496896,
-    "m15": 30982.0793047397,
-    "m30": 48103.9761699184,
-    "h1": 101599.484746538,
-    "h6": 864019.164798623,
-    "h24": 2233453.21949911
+    "m5": 12218.8533783529,
+    "m15": 36586.8543485424,
+    "m30": 54892.6764026743,
+    "h1": 108354.248692978,
+    "h6": 871715.758489391,
+    "h24": 2245660.0418819
    }
   },
   {
@@ -88,26 +88,26 @@
    "base_token": "FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump",
    "base_symbol": "GEEG",
    "base_name": "geeg",
-   "price_usd": 9.424915005291585e-05,
-   "reserve_usd": 23217.249,
-   "fdv_usd": 93198.11045,
+   "price_usd": 8.159959965293945e-05,
+   "reserve_usd": 22331.5632,
+   "fdv_usd": 81599.59965,
    "created_at": "2026-11-30T21:07:33Z",
-   "age_hours": 19.732233963333336,
+   "age_hours": 19.80198336833333,
    "price_change": {
-    "m5": 4.041,
-    "m15": 16.468,
-    "m30": 29.983,
-    "h1": 33.115,
-    "h6": -17.824,
-    "h24": 202.774
+    "m5": -6.321,
+    "m15": -1.581,
+    "m30": 13.797,
+    "h1": 6.322,
+    "h6": -24.987,
+    "h24": 165.094
    },
    "volume_usd": {
-    "m5": 1384.2068904541,
-    "m15": 3830.2423992793,
-    "m30": 5160.424473136,
-    "h1": 9106.8673910921,
-    "h6": 92402.7271399086,
-    "h24": 1447959.36534808
+    "m5": 900.9284913711,
+    "m15": 4640.7937566027,
+    "m30": 6367.1760723866,
+    "h1": 9421.0436865912,
+    "h6": 93429.1864721845,
+    "h24": 1449443.02638586
    }
   },
   {
@@ -117,26 +117,26 @@
    "base_token": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
    "base_symbol": "POIS",
    "base_name": "Pois",
-   "price_usd": 0.0012139288382403007,
-   "reserve_usd": 98849.3826,
-   "fdv_usd": 1201579.36035888,
+   "price_usd": 0.0012028104667630864,
+   "reserve_usd": 97565.7045,
+   "fdv_usd": 1201326.27573732,
    "created_at": "2025-09-25T05:26:21Z",
-   "age_hours": 10379.41890072139,
+   "age_hours": 10379.488650140001,
    "price_change": {
-    "m5": -1.115,
-    "m15": 0.274,
-    "m30": 2.986,
-    "h1": 4.461,
-    "h6": 56.427,
-    "h24": 73.898
+    "m5": -0.978,
+    "m15": -1.557,
+    "m30": 1.201,
+    "h1": -2.318,
+    "h6": 56.407,
+    "h24": 68.631
    },
    "volume_usd": {
-    "m5": 259.6755908813,
-    "m15": 2422.1022876829,
-    "m30": 6406.2529270982,
-    "h1": 14870.7687756128,
-    "h6": 398102.430697403,
-    "h24": 697308.384471095
+    "m5": 2669.8056881168,
+    "m15": 4347.0133672164,
+    "m30": 8026.766333395,
+    "h1": 14824.9321213171,
+    "h6": 400197.080615266,
+    "h24": 698100.175799636
    }
   },
   {
@@ -146,55 +146,26 @@
    "base_token": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
    "base_symbol": "JOB",
    "base_name": "DogWifJob",
-   "price_usd": 0.0035381395292559403,
-   "reserve_usd": 214365.5488,
-   "fdv_usd": 3443054.04710593,
+   "price_usd": 0.003491476407594492,
+   "reserve_usd": 211876.8691,
+   "fdv_usd": 3367989.3334075,
    "created_at": "2026-10-27T19:13:28Z",
-   "age_hours": 837.6336228944444,
+   "age_hours": 837.7033723108333,
    "price_change": {
-    "m5": 0.161,
-    "m15": 0.09,
-    "m30": 1.867,
-    "h1": -5.767,
-    "h6": -18.173,
-    "h24": 64.827
+    "m5": -1.494,
+    "m15": -1.716,
+    "m30": -1.102,
+    "h1": -5.159,
+    "h6": -15.292,
+    "h24": 67.586
    },
    "volume_usd": {
-    "m5": 1213.8913937277,
-    "m15": 5146.5288677661,
-    "m30": 11908.5112532624,
-    "h1": 37252.380182851,
-    "h6": 307900.282022399,
-    "h24": 1180611.07579342
-   }
-  },
-  {
-   "address": "4dtWNYN7uvfBBvUs5LUDtoHyHMAQc9nZKUmBS64GyVju",
-   "name": "XORA / SOL",
-   "dex": "pumpswap",
-   "base_token": "BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump",
-   "base_symbol": "XORA",
-   "base_name": "Xora Agent",
-   "price_usd": 3.8832850685728786e-05,
-   "reserve_usd": 13287.6034,
-   "fdv_usd": 38674.7148752331,
-   "created_at": "2026-11-30T22:52:06Z",
-   "age_hours": 17.98973406138889,
-   "price_change": {
-    "m5": -1.01,
-    "m15": 4.316,
-    "m30": -13.908,
-    "h1": 9.77,
-    "h6": 12.021,
-    "h24": 47.268
-   },
-   "volume_usd": {
-    "m5": 208.1431959741,
-    "m15": 1052.1933715286,
-    "m30": 2478.4644425557,
-    "h1": 4625.5247471584,
-    "h6": 21966.1884353268,
-    "h24": 348457.462526463
+    "m5": 2667.0409378446,
+    "m15": 6183.9636785339,
+    "m30": 12043.9123785875,
+    "h1": 35079.9568800532,
+    "h6": 305813.657692084,
+    "h24": 1179011.39038909
    }
   },
   {
@@ -204,55 +175,84 @@
    "base_token": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
    "base_symbol": "SI",
    "base_name": "Super Inu",
-   "price_usd": 0.012134380011916692,
-   "reserve_usd": 438749.2158,
-   "fdv_usd": 12064821.4383931,
+   "price_usd": 0.012195568159874128,
+   "reserve_usd": 442639.0049,
+   "fdv_usd": 12125658.8362072,
    "created_at": "2026-09-21T15:45:01Z",
-   "age_hours": 1705.1091403305556,
+   "age_hours": 1705.1802482033331,
    "price_change": {
-    "m5": 2.039,
-    "m15": 0.0,
-    "m30": -4.544,
-    "h1": 0.909,
-    "h6": 13.118,
-    "h24": 38.452
+    "m5": 0.141,
+    "m15": 2.122,
+    "m30": -1.215,
+    "h1": 3.826,
+    "h6": 11.708,
+    "h24": 42.242
    },
    "volume_usd": {
-    "m5": 1909.2919751496,
-    "m15": 3753.7463285025,
-    "m30": 9572.8860983783,
-    "h1": 20823.119292125,
-    "h6": 238334.58871556,
-    "h24": 402844.167607925
+    "m5": 92.3907327987,
+    "m15": 2052.9921439736,
+    "m30": 7520.7338640803,
+    "h1": 16525.7626210406,
+    "h6": 235123.74774632,
+    "h24": 401886.594960157
    }
   },
   {
-   "address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
-   "name": "TRUMP / USDC",
-   "dex": "meteora",
-   "base_token": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
-   "base_symbol": "TRUMP",
-   "base_name": "OFFICIAL TRUMP",
-   "price_usd": 0.9608474879397337,
-   "reserve_usd": 4172052.4935,
-   "fdv_usd": 993869071.904765,
-   "created_at": "2025-01-18T06:53:58Z",
-   "age_hours": 16377.958622831944,
+   "address": "4dtWNYN7uvfBBvUs5LUDtoHyHMAQc9nZKUmBS64GyVju",
+   "name": "XORA / SOL",
+   "dex": "pumpswap",
+   "base_token": "BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump",
+   "base_symbol": "XORA",
+   "base_name": "Xora Agent",
+   "price_usd": 3.64855547101789e-05,
+   "reserve_usd": 12783.3471,
+   "fdv_usd": 36336.9775950375,
+   "created_at": "2026-11-30T22:52:06Z",
+   "age_hours": 18.05948349361111,
    "price_change": {
-    "m5": -7.166,
-    "m15": -8.609,
-    "m30": -5.521,
-    "h1": -0.808,
-    "h6": 25.063,
-    "h24": 37.472
+    "m5": -2.807,
+    "m15": -14.232,
+    "m30": -20.589,
+    "h1": 2.773,
+    "h6": 5.039,
+    "h24": 38.366
    },
    "volume_usd": {
-    "m5": 310903.543428838,
-    "m15": 523629.704010609,
-    "m30": 996756.667929007,
-    "h1": 2152246.60022765,
-    "h6": 4599310.44083722,
-    "h24": 7344279.74952911
+    "m5": 325.506955547,
+    "m15": 1026.6084671327,
+    "m30": 2289.1768268954,
+    "h1": 4871.9550989408,
+    "h6": 22241.4516902777,
+    "h24": 348782.96948201
+   }
+  },
+  {
+   "address": "E5hc9u8Vm45aFdMeAVnDRuZZm53xpquMxBs9hWNjgszd",
+   "name": "EMMA / SOL",
+   "dex": "fluxbeam",
+   "base_token": "68j2Vu5YunkPVK6BvwEK3fkZk3pCuSNC7QHJqyquXmvX",
+   "base_symbol": "EMMA",
+   "base_name": "Emma AI",
+   "price_usd": 0.00012432083434604327,
+   "reserve_usd": 114431.1999,
+   "fdv_usd": 121982.757793286,
+   "created_at": "2026-12-01T16:53:37Z",
+   "age_hours": 0.03281810611111111,
+   "price_change": {
+    "m5": 32.992,
+    "m15": 32.992,
+    "m30": 32.992,
+    "h1": 32.992,
+    "h6": 32.992,
+    "h24": 32.992
+   },
+   "volume_usd": {
+    "m5": 257.3149264121,
+    "m15": 257.3149264121,
+    "m30": 257.3149264121,
+    "h1": 257.3149264121,
+    "h6": 257.3149264121,
+    "h24": 257.3149264121
    }
   }
  ],
@@ -264,26 +264,26 @@
    "base_token": "Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump",
    "base_symbol": "PUMPCHAN",
    "base_name": "PumpChan",
-   "price_usd": 0.0025028209651088867,
-   "reserve_usd": 126008.6996,
-   "fdv_usd": 2455802.75633081,
+   "price_usd": 0.002506062876029824,
+   "reserve_usd": 126927.0888,
+   "fdv_usd": 2480342.81766963,
    "created_at": "2026-11-26T01:31:10Z",
-   "age_hours": 135.33862292305554,
+   "age_hours": 135.40837233333332,
    "price_change": {
-    "m5": 2.67,
-    "m15": 2.914,
-    "m30": -2.246,
-    "h1": -3.771,
-    "h6": -68.73,
-    "h24": -89.933
+    "m5": -0.698,
+    "m15": 3.809,
+    "m30": -2.493,
+    "h1": -4.907,
+    "h6": -68.56,
+    "h24": -89.795
    },
    "volume_usd": {
-    "m5": 1296.1562948048,
-    "m15": 6150.3900560736,
-    "m30": 12013.6997266438,
-    "h1": 24182.9308599645,
-    "h6": 320661.430569453,
-    "h24": 1271202.34817474
+    "m5": 1801.8046579256,
+    "m15": 5991.0774564769,
+    "m30": 12625.0653988646,
+    "h1": 23847.0123818601,
+    "h6": 321274.896194232,
+    "h24": 1270837.48937321
    }
   },
   {
@@ -293,26 +293,26 @@
    "base_token": "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw",
    "base_symbol": "FORTNITE2",
    "base_name": "Fortnite 2",
-   "price_usd": 3.686118752587213e-05,
-   "reserve_usd": 16387.9816,
-   "fdv_usd": 36726.7341910625,
+   "price_usd": 3.7879980409644705e-05,
+   "reserve_usd": 16505.9186,
+   "fdv_usd": 37202.7103143996,
    "created_at": "2026-11-28T23:17:26Z",
-   "age_hours": 65.56886269527777,
+   "age_hours": 65.63997048833333,
    "price_change": {
-    "m5": 2.876,
-    "m15": 1.037,
-    "m30": -0.075,
-    "h1": -1.482,
-    "h6": -39.918,
-    "h24": -70.783
+    "m5": 0.908,
+    "m15": 5.026,
+    "m30": 3.464,
+    "h1": -0.639,
+    "h6": -41.731,
+    "h24": -68.86
    },
    "volume_usd": {
-    "m5": 202.6863337341,
-    "m15": 364.3303379311,
-    "m30": 750.2278286366,
-    "h1": 1380.3511425717,
-    "h6": 23836.1749613134,
-    "h24": 360709.55456972
+    "m5": 138.6778470563,
+    "m15": 410.1953515917,
+    "m30": 849.2772235252,
+    "h1": 1422.8488545667,
+    "h6": 23721.3053718664,
+    "h24": 356324.20817851
    }
   },
   {
@@ -322,26 +322,26 @@
    "base_token": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
    "base_symbol": "XRP1000",
    "base_name": "XRP1000",
-   "price_usd": 9.029134970832574e-05,
-   "reserve_usd": 21408.6576,
-   "fdv_usd": 87632.9236098975,
+   "price_usd": 9.025200464149424e-05,
+   "reserve_usd": 21547.3033,
+   "fdv_usd": 87073.6629318104,
    "created_at": "2026-11-28T19:51:13Z",
-   "age_hours": 69.00580718527777,
+   "age_hours": 69.07691498,
    "price_change": {
-    "m5": 0.234,
-    "m15": 1.309,
-    "m30": 7.27,
-    "h1": 48.436,
-    "h6": -26.842,
-    "h24": -46.246
+    "m5": 0.956,
+    "m15": -0.878,
+    "m30": -2.524,
+    "h1": 53.022,
+    "h6": -23.379,
+    "h24": -47.616
    },
    "volume_usd": {
-    "m5": 291.839542038,
-    "m15": 590.042554738,
-    "m30": 3930.8650666452,
-    "h1": 7475.2432192252,
-    "h6": 40181.4617395944,
-    "h24": 177637.140816512
+    "m5": 161.4684897729,
+    "m15": 676.1934894473,
+    "m30": 2943.0054024324,
+    "h1": 7334.510682679,
+    "h6": 39784.3294634625,
+    "h24": 177469.755285989
    }
   },
   {
@@ -351,84 +351,26 @@
    "base_token": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
    "base_symbol": "PQC",
    "base_name": "pqc.market",
-   "price_usd": 4.3260026825169353e-05,
-   "reserve_usd": 21866.7117,
-   "fdv_usd": 41385.1142612519,
+   "price_usd": 4.222979528487468e-05,
+   "reserve_usd": 21643.7671,
+   "fdv_usd": 40399.533494512,
    "created_at": "2026-10-08T02:44:04Z",
-   "age_hours": 1310.1249737044445,
+   "age_hours": 1310.1960815644445,
    "price_change": {
     "m5": 0.0,
-    "m15": 0.693,
-    "m30": -9.357,
-    "h1": -2.417,
-    "h6": -22.866,
-    "h24": -38.515
+    "m15": -1.214,
+    "m30": -2.025,
+    "h1": -4.662,
+    "h6": -20.895,
+    "h24": -47.537
    },
    "volume_usd": {
-    "m5": 3.4096489659,
-    "m15": 85.3372459404,
-    "m30": 1172.5578005986,
-    "h1": 1389.8679394807,
-    "h6": 5126.9466226779,
-    "h24": 548013.960971488
-   }
-  },
-  {
-   "address": "6XAex22fAkvjenHg89jHzrcMKZdCU1nZJjdr25jsUaaa",
-   "name": "FIGHT / USDC",
-   "dex": "meteora",
-   "base_token": "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU",
-   "base_symbol": "FIGHT",
-   "base_name": "Fight",
-   "price_usd": 0.015108184303358394,
-   "reserve_usd": 140678.9319,
-   "fdv_usd": 136591190.683436,
-   "created_at": "2026-01-22T07:30:03Z",
-   "age_hours": 7521.3572340274995,
-   "price_change": {
-    "m5": -0.184,
-    "m15": -4.145,
-    "m30": 2.014,
-    "h1": 4.077,
-    "h6": 16.386,
-    "h24": -32.279
-   },
-   "volume_usd": {
-    "m5": 2959.8063265359,
-    "m15": 29711.9664313194,
-    "m30": 46917.534117409,
-    "h1": 71610.0208122321,
-    "h6": 249040.901626654,
-    "h24": 1214875.72824235
-   }
-  },
-  {
-   "address": "3peugE6Fm4fpaVvrV2KBFN3nvLbCGEhGoUXDDxAHuscR",
-   "name": "SIDOOR / SOL",
-   "dex": "meteora-damm-v2",
-   "base_token": "zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor",
-   "base_symbol": "SIDOOR",
-   "base_name": "SIDOOR",
-   "price_usd": 0.0005425631065804212,
-   "reserve_usd": 55268.8623,
-   "fdv_usd": 484194.501403051,
-   "created_at": "2026-11-21T20:46:30Z",
-   "age_hours": 236.08441825944445,
-   "price_change": {
-    "m5": 0.0,
-    "m15": 1.623,
-    "m30": 1.535,
-    "h1": -0.166,
-    "h6": 7.005,
-    "h24": -31.347
-   },
-   "volume_usd": {
-    "m5": 248.8297555979,
-    "m15": 421.0920542888,
-    "m30": 1727.796853678,
-    "h1": 4037.4343946782,
-    "h6": 32732.0993164359,
-    "h24": 130958.032039591
+    "m5": 123.1035933812,
+    "m15": 157.0214161212,
+    "m30": 208.8467129052,
+    "h1": 1476.7426449948,
+    "h6": 5207.1890531943,
+    "h24": 546775.736135741
    }
   },
   {
@@ -438,55 +380,113 @@
    "base_token": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
    "base_symbol": "GROKTIMUS",
    "base_name": "Groktimus",
-   "price_usd": 0.0008142675677094432,
-   "reserve_usd": 75627.6221,
-   "fdv_usd": 841249.479592606,
+   "price_usd": 0.0006903880611235249,
+   "reserve_usd": 66594.8881,
+   "fdv_usd": 687643.596564968,
    "created_at": "2026-11-29T22:22:07Z",
-   "age_hours": 42.48945619277778,
+   "age_hours": 42.55920561388889,
    "price_change": {
-    "m5": 2.075,
-    "m15": 38.485,
-    "m30": 168.56,
-    "h1": 149.269,
-    "h6": -22.553,
-    "h24": -27.088
+    "m5": -17.421,
+    "m15": -10.576,
+    "m30": 69.184,
+    "h1": 107.911,
+    "h6": -45.473,
+    "h24": -40.303
    },
    "volume_usd": {
-    "m5": 80699.9958730019,
-    "m15": 106398.452361935,
-    "m30": 133670.393227353,
-    "h1": 152608.134150605,
-    "h6": 498142.650314302,
-    "h24": 1722144.03848664
+    "m5": 7526.7167542629,
+    "m15": 96324.0067543379,
+    "m30": 136866.211845169,
+    "h1": 160393.264834963,
+    "h6": 494462.139860076,
+    "h24": 1729735.58899058
    }
   },
   {
-   "address": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
-   "name": "JIMMY / SOL",
+   "address": "5uQYALFxEEwA7ewuDRiHbQrgdmFkb3safev3SWvQ677S",
+   "name": "MICHAEL / SOL",
    "dex": "pumpswap",
-   "base_token": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
-   "base_symbol": "JIMMY",
-   "base_name": "Jimmy Rustles",
-   "price_usd": 0.0004785752783248571,
-   "reserve_usd": 66919.1681,
-   "fdv_usd": 446886.168238117,
-   "created_at": "2026-11-23T21:11:11Z",
-   "age_hours": 187.67302942777778,
+   "base_token": "CD2tHdvkAgKWCUzWtT33H5gAoiGKURsTY5AMFNBhHNHA",
+   "base_symbol": "MICHAEL",
+   "base_name": "RIP Michael Caine",
+   "price_usd": 2.205091129044197e-05,
+   "reserve_usd": 11907.4948,
+   "fdv_usd": 22595.79272,
+   "created_at": "2026-12-01T16:53:35Z",
+   "age_hours": 0.03337369166666667,
    "price_change": {
-    "m5": -0.718,
-    "m15": 3.195,
-    "m30": 2.301,
-    "h1": -3.859,
-    "h6": -17.929,
-    "h24": -26.324
+    "m5": -34.093,
+    "m15": -34.093,
+    "m30": -34.093,
+    "h1": -34.093,
+    "h6": -34.093,
+    "h24": -34.093
    },
    "volume_usd": {
-    "m5": 575.4644556041,
-    "m15": 1871.4398619848,
-    "m30": 4698.3448941815,
-    "h1": 11214.663269072,
-    "h6": 69396.029046711,
-    "h24": 259407.305692996
+    "m5": 66532.5552891935,
+    "m15": 66532.5552891935,
+    "m30": 66532.5552891935,
+    "h1": 66532.5552891935,
+    "h6": 66532.5552891935,
+    "h24": 66532.5552891935
+   }
+  },
+  {
+   "address": "6XAex22fAkvjenHg89jHzrcMKZdCU1nZJjdr25jsUaaa",
+   "name": "FIGHT / USDC",
+   "dex": "meteora",
+   "base_token": "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU",
+   "base_symbol": "FIGHT",
+   "base_name": "Fight",
+   "price_usd": 0.015113711349064083,
+   "reserve_usd": 139143.743,
+   "fdv_usd": 134733692.399569,
+   "created_at": "2026-01-22T07:30:03Z",
+   "age_hours": 7521.426983451666,
+   "price_change": {
+    "m5": -0.953,
+    "m15": -0.855,
+    "m30": -1.868,
+    "h1": 1.227,
+    "h6": 15.734,
+    "h24": -31.465
+   },
+   "volume_usd": {
+    "m5": 3132.6970658647,
+    "m15": 20020.0981485051,
+    "m30": 42173.7960003967,
+    "h1": 71888.5126725973,
+    "h6": 251493.202344483,
+    "h24": 1209240.58308196
+   }
+  },
+  {
+   "address": "3peugE6Fm4fpaVvrV2KBFN3nvLbCGEhGoUXDDxAHuscR",
+   "name": "SIDOOR / SOL",
+   "dex": "meteora-damm-v2",
+   "base_token": "zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor",
+   "base_symbol": "SIDOOR",
+   "base_name": "SIDOOR",
+   "price_usd": 0.0005432547048666905,
+   "reserve_usd": 55584.2298,
+   "fdv_usd": 484756.422578029,
+   "created_at": "2026-11-21T20:46:30Z",
+   "age_hours": 236.15552605083332,
+   "price_change": {
+    "m5": 0.0,
+    "m15": 1.191,
+    "m30": 1.396,
+    "h1": -1.428,
+    "h6": 7.142,
+    "h24": -31.259
+   },
+   "volume_usd": {
+    "m5": 11.6763874089,
+    "m15": 260.5061430068,
+    "m30": 736.3245587227,
+    "h1": 2447.9265417194,
+    "h6": 31977.5783196823,
+    "h24": 130969.708427
    }
   }
  ],
@@ -495,239 +495,233 @@
   "by_dex": [
    {
     "dex": "pump-fun",
-    "count": 55,
-    "liquidity": 86679.55897123742,
-    "volume_24h": 165910.39342784317
+    "count": 53,
+    "liquidity": 98129.46700000002,
+    "volume_24h": 241564.04809810448
    },
    {
     "dex": "pumpswap",
-    "count": 3,
-    "liquidity": 24721.6122,
-    "volume_24h": 2255.5384147902005
+    "count": 5,
+    "liquidity": 45717.5115,
+    "volume_24h": 153453.23294486088
    },
    {
     "dex": "fluxbeam",
-    "count": 1,
-    "liquidity": 0.0,
-    "volume_24h": 63.3438107146
-   },
-   {
-    "dex": "hadron",
-    "count": 1,
-    "liquidity": 37.8673640838785,
-    "volume_24h": 2.1163364049
+    "count": 2,
+    "liquidity": 217366.3894,
+    "volume_24h": 430.7203930625
    }
   ],
-  "median_liquidity": 1738.8845000000001,
-  "total_liquidity": 111439.0385353213,
+  "median_liquidity": 1747.3386,
+  "total_liquidity": 361213.3679,
   "deepest": [
    {
-    "address": "BAcrcjvrYxPVPy8UWVn4e9XPejLhhMQAZcBqpXECt725",
-    "name": "GROKTIMUS / SOL",
+    "address": "E5hc9u8Vm45aFdMeAVnDRuZZm53xpquMxBs9hWNjgszd",
+    "name": "EMMA / SOL",
+    "dex": "fluxbeam",
+    "base_token": "68j2Vu5YunkPVK6BvwEK3fkZk3pCuSNC7QHJqyquXmvX",
+    "base_symbol": "EMMA",
+    "base_name": "Emma AI",
+    "price_usd": 0.00012432083434604327,
+    "reserve_usd": 114431.1999,
+    "fdv_usd": 121982.757793286,
+    "created_at": "2026-12-01T16:53:37Z",
+    "age_hours": 0.03281810611111111,
+    "price_change": {
+     "m5": 32.992,
+     "m15": 32.992,
+     "m30": 32.992,
+     "h1": 32.992,
+     "h6": 32.992,
+     "h24": 32.992
+    },
+    "volume_usd": {
+     "m5": 257.3149264121,
+     "m15": 257.3149264121,
+     "m30": 257.3149264121,
+     "h1": 257.3149264121,
+     "h6": 257.3149264121,
+     "h24": 257.3149264121
+    }
+   },
+   {
+    "address": "E5hc9u8Vm45aFdMeAVnDRuZZm53xpquMxBs9hWNjgszd",
+    "name": "EMMA / SOL",
+    "dex": "fluxbeam",
+    "base_token": "68j2Vu5YunkPVK6BvwEK3fkZk3pCuSNC7QHJqyquXmvX",
+    "base_symbol": "EMMA",
+    "base_name": "Emma AI",
+    "price_usd": 0.00011892294929218152,
+    "reserve_usd": 102935.1895,
+    "fdv_usd": 110888.967927056,
+    "created_at": "2026-12-01T16:53:37Z",
+    "age_hours": 0.031349497500000004,
+    "price_change": {
+     "m5": 20.897,
+     "m15": 20.897,
+     "m30": 20.897,
+     "h1": 20.897,
+     "h6": 20.897,
+     "h24": 20.897
+    },
+    "volume_usd": {
+     "m5": 173.4054666504,
+     "m15": 173.4054666504,
+     "m30": 173.4054666504,
+     "h1": 173.4054666504,
+     "h6": 173.4054666504,
+     "h24": 173.4054666504
+    }
+   },
+   {
+    "address": "4RmoqZq8X3aRCnyhLMkDdyTqQZ3SypjRvcm5HiAj1Uut",
+    "name": "FORTFINITE / SOL",
     "dex": "pumpswap",
-    "base_token": "HYHruke5C4tTZKTbUbPi3TA7JHtEYdgpK8mnpbbEHAtn",
-    "base_symbol": "GROKTIMUS",
-    "base_name": "Groktimus",
-    "price_usd": 6.80291343862724e-06,
-    "reserve_usd": 12360.8061,
-    "fdv_usd": 6802.913439,
-    "created_at": "2026-12-01T16:48:22Z",
-    "age_hours": 0.04914305333333334,
+    "base_token": "bYpY8ZSUNDNNjdGhPgAKHQRJv3WPC9GJd8f9cgWu33X",
+    "base_symbol": "FORTFINITE",
+    "base_name": "FORTNITE INFINITE",
+    "price_usd": 0.00017750231162606359,
+    "reserve_usd": 21628.2281,
+    "fdv_usd": 171072.446,
+    "created_at": "2026-12-01T16:53:37Z",
+    "age_hours": 0.03281807472222222,
     "price_change": {
-     "m5": 12.498,
-     "m15": 12.498,
-     "m30": 12.498,
-     "h1": 12.498,
-     "h6": 12.498,
-     "h24": 12.498
+     "m5": 31.352,
+     "m15": 31.352,
+     "m30": 31.352,
+     "h1": 31.352,
+     "h6": 31.352,
+     "h24": 31.352
     },
     "volume_usd": {
-     "m5": 1126.3348585266,
-     "m15": 1126.3348585266,
-     "m30": 1126.3348585266,
-     "h1": 1126.3348585266,
-     "h6": 1126.3348585266,
-     "h24": 1126.3348585266
+     "m5": 40503.4381802282,
+     "m15": 40503.4381802282,
+     "m30": 40503.4381802282,
+     "h1": 40503.4381802282,
+     "h6": 40503.4381802282,
+     "h24": 40503.4381802282
     }
    },
    {
-    "address": "BAcrcjvrYxPVPy8UWVn4e9XPejLhhMQAZcBqpXECt725",
-    "name": "GROKTIMUS / SOL",
+    "address": "5uQYALFxEEwA7ewuDRiHbQrgdmFkb3safev3SWvQ677S",
+    "name": "MICHAEL / SOL",
     "dex": "pumpswap",
-    "base_token": "HYHruke5C4tTZKTbUbPi3TA7JHtEYdgpK8mnpbbEHAtn",
-    "base_symbol": "GROKTIMUS",
-    "base_name": "Groktimus",
-    "price_usd": 6.556487482777173e-06,
-    "reserve_usd": 12360.8061,
-    "fdv_usd": 6802.913439,
-    "created_at": "2026-12-01T16:48:22Z",
-    "age_hours": 0.050536162499999995,
+    "base_token": "CD2tHdvkAgKWCUzWtT33H5gAoiGKURsTY5AMFNBhHNHA",
+    "base_symbol": "MICHAEL",
+    "base_name": "RIP Michael Caine",
+    "price_usd": 2.736070259994377e-05,
+    "reserve_usd": 12092.01,
+    "fdv_usd": 31347.24538,
+    "created_at": "2026-12-01T16:53:35Z",
+    "age_hours": 0.03190507305555555,
     "price_change": {
-     "m5": 12.498,
-     "m15": 12.498,
-     "m30": 12.498,
-     "h1": 12.498,
-     "h6": 12.498,
-     "h24": 12.498
+     "m5": -4.237,
+     "m15": -4.237,
+     "m30": -4.237,
+     "h1": -4.237,
+     "h6": -4.237,
+     "h24": -4.237
     },
     "volume_usd": {
-     "m5": 1126.3348585266,
-     "m15": 1126.3348585266,
-     "m30": 1126.3348585266,
-     "h1": 1126.3348585266,
-     "h6": 1126.3348585266,
-     "h24": 1126.3348585266
+     "m5": 46398.9483068722,
+     "m15": 46398.9483068722,
+     "m30": 46398.9483068722,
+     "h1": 46398.9483068722,
+     "h6": 46398.9483068722,
+     "h24": 46398.9483068722
     }
    },
    {
-    "address": "7urAX2cRRfaQiyrNHj5jp5FaKQmsgZkMQ3Acm5TQVPvr",
-    "name": "$LA BEAST / SOL",
-    "dex": "pump-fun",
-    "base_token": "3aitC2g9xkXArq2SWNeUdiZUz7xJxZFme4q59JTqpump",
-    "base_symbol": "$LA BEAST",
-    "base_name": "$HAVE A GOOD DAY",
-    "price_usd": 6.858855067192589e-06,
-    "reserve_usd": 5392.6094,
-    "fdv_usd": 13717.710134,
-    "created_at": "2026-12-01T16:48:16Z",
-    "age_hours": 0.052202856666666665,
+    "address": "5uQYALFxEEwA7ewuDRiHbQrgdmFkb3safev3SWvQ677S",
+    "name": "MICHAEL / SOL",
+    "dex": "pumpswap",
+    "base_token": "CD2tHdvkAgKWCUzWtT33H5gAoiGKURsTY5AMFNBhHNHA",
+    "base_symbol": "MICHAEL",
+    "base_name": "RIP Michael Caine",
+    "price_usd": 2.205091129044197e-05,
+    "reserve_usd": 11907.4948,
+    "fdv_usd": 22595.79272,
+    "created_at": "2026-12-01T16:53:35Z",
+    "age_hours": 0.03337369166666667,
     "price_change": {
-     "m5": 232.353,
-     "m15": 232.353,
-     "m30": 232.353,
-     "h1": 232.353,
-     "h6": 232.353,
-     "h24": 232.353
+     "m5": -34.093,
+     "m15": -34.093,
+     "m30": -34.093,
+     "h1": -34.093,
+     "h6": -34.093,
+     "h24": -34.093
     },
     "volume_usd": {
-     "m5": 163.239870262,
-     "m15": 163.239870262,
-     "m30": 163.239870262,
-     "h1": 163.239870262,
-     "h6": 163.239870262,
-     "h24": 163.239870262
-    }
-   },
-   {
-    "address": "22usjmQHgBJ2EFK6rJpsRX4vtHqupR1h1ZmoPTDCFb1s",
-    "name": "Perps / SOL",
-    "dex": "pump-fun",
-    "base_token": "KzgZnXZqCrYsoW8S62s2btfpY8TuRMzbire2U1Zpump",
-    "base_symbol": "PERPS",
-    "base_name": "Perpetuals",
-    "price_usd": 9.198375943004253e-06,
-    "reserve_usd": 4517.7366,
-    "fdv_usd": 8179.782604,
-    "created_at": "2026-12-01T16:48:26Z",
-    "age_hours": 0.048031921944444445,
-    "price_change": {
-     "m5": 43.006,
-     "m15": 43.006,
-     "m30": 43.006,
-     "h1": 43.006,
-     "h6": 43.006,
-     "h24": 43.006
-    },
-    "volume_usd": {
-     "m5": 9130.1705019721,
-     "m15": 9130.1705019721,
-     "m30": 9130.1705019721,
-     "h1": 9130.1705019721,
-     "h6": 9130.1705019721,
-     "h24": 9130.1705019721
-    }
-   },
-   {
-    "address": "22usjmQHgBJ2EFK6rJpsRX4vtHqupR1h1ZmoPTDCFb1s",
-    "name": "Perps / SOL",
-    "dex": "pump-fun",
-    "base_token": "KzgZnXZqCrYsoW8S62s2btfpY8TuRMzbire2U1Zpump",
-    "base_symbol": "PERPS",
-    "base_name": "Perpetuals",
-    "price_usd": 9.748912054914432e-06,
-    "reserve_usd": 4190.3268,
-    "fdv_usd": 10078.23578,
-    "created_at": "2026-12-01T16:48:26Z",
-    "age_hours": 0.049425027222222216,
-    "price_change": {
-     "m5": 76.197,
-     "m15": 76.197,
-     "m30": 76.197,
-     "h1": 76.197,
-     "h6": 76.197,
-     "h24": 76.197
-    },
-    "volume_usd": {
-     "m5": 11890.7423118162,
-     "m15": 11890.7423118162,
-     "m30": 11890.7423118162,
-     "h1": 11890.7423118162,
-     "h6": 11890.7423118162,
-     "h24": 11890.7423118162
+     "m5": 66532.5552891935,
+     "m15": 66532.5552891935,
+     "m30": 66532.5552891935,
+     "h1": 66532.5552891935,
+     "h6": 66532.5552891935,
+     "h24": 66532.5552891935
     }
    }
   ],
   "addresses": [
-   "2UtcL6GceGekq9EU3W98CfAupuKh3udmD5PzKWCMAqzb",
-   "22usjmQHgBJ2EFK6rJpsRX4vtHqupR1h1ZmoPTDCFb1s",
-   "6pP3c4zfBPW9YpGhJJ1oNaeo4oNJezBjKUR69R18zXW4",
-   "3A1ftjHt4nDKQZzUtYeipqwnAZzkmW5o8knmwzRzFJcH",
-   "BAcrcjvrYxPVPy8UWVn4e9XPejLhhMQAZcBqpXECt725",
-   "EJg4o4wroN8zuvcbggHBkLbYim3qpnn2Pt6R9HERqjHU",
-   "FN3NGcmN7cptjXd7pd5MiU9ea3wyMNGi3FnHGMg6Fz8Z",
-   "7urAX2cRRfaQiyrNHj5jp5FaKQmsgZkMQ3Acm5TQVPvr",
-   "8ykJ4foBp9enPyDHxWYMiodrpm9HYUaPP9ghEfcC1QKV",
-   "C7Q7arhYFkZQ7shho6T8jPSE7bdgrFW61nzao38vK3cB",
-   "GK96edQCcQknHDBxcfvRVX8RBsrjr1EESwW6pQuMt6c7",
-   "FhgkKUP7SbR995QLbR9voZMFW5KvrSx3PiyFA2mtXjeG",
-   "8WP8pw4WTN6yu5YL5mcjFqB9SvPp7FFc9v5tKzCh5tz7",
-   "3zoz6diXPaJkbyJrRHLqHpzcaE4MAWLsW5KHJgRuLZG1",
-   "BwbPqw8P8wqLBGGY4GHameK5wrD6UskUJXnEKArEhSJV",
-   "GrJuXZ9r13a1u2FkVATicHn7hymCsNommhXAERPUqAb8",
-   "9TDG7qSBoDzXEegP8wLmMd4KahaBeCHuecS3uDqBKdsz",
-   "Er64TtJ6sjXvBAmvXDTSEYLg9cHfnvMTfQLCj29dgvde",
-   "HstTpaLdfYz3Hs4JYbC16RvkhkxDgCsVMN1G7ghR25ey",
-   "Ghb4wUPD576eDCLqkCkbgysM8wU8SQChxU18QKjMkRwu",
-   "Hb9QqK5TAjjqSD2j5ZSho8pCK2EdVriAfEFQKgFGKK2Z",
-   "BVriLHgPrjZbffZU4N3KPFUubnBjaGZwfDiNzA4jKJwt",
-   "31XV4C2BTZrYJa7uCaRnh5unTEraVS5ZbV5KDFFZ6MXx",
-   "632eFG2GPwmm167KrPxWL85Lbbb9ygLov3jxw4JsWJPa",
-   "Ha6nA9La8vzXM92TyZUwrv8CUUF2iA65HgJneKDhWp1F",
-   "2o4XL8J1eF85VJmWc66MpgGzg8BJL3TNbAxq5F9kQoCS",
-   "CjCp9GWHeF2KedhRCveG2QwhVwsmHPqSDuDwSQrUVg3d",
-   "GKTxGHFwwMQ9QRihoTkMv2Z3KaRox8k5avBJLqeTnvG3",
-   "8qVxojBEKCGGc6Y7QD1HJb7yDyqHFV8RJFuukMsjSQ7c",
-   "EmC1PKfh2ETf3oj7RanmBge6iBfkP5YxC5EKxsCRkx4H",
-   "2UtcL6GceGekq9EU3W98CfAupuKh3udmD5PzKWCMAqzb",
-   "J6KAFoUWYL3VKBokpC9nPs9s8mFdSNPUBK14TN85xfWd",
-   "22usjmQHgBJ2EFK6rJpsRX4vtHqupR1h1ZmoPTDCFb1s",
-   "6pP3c4zfBPW9YpGhJJ1oNaeo4oNJezBjKUR69R18zXW4",
-   "3A1ftjHt4nDKQZzUtYeipqwnAZzkmW5o8knmwzRzFJcH",
-   "BAcrcjvrYxPVPy8UWVn4e9XPejLhhMQAZcBqpXECt725",
-   "EJg4o4wroN8zuvcbggHBkLbYim3qpnn2Pt6R9HERqjHU",
-   "FN3NGcmN7cptjXd7pd5MiU9ea3wyMNGi3FnHGMg6Fz8Z",
-   "7urAX2cRRfaQiyrNHj5jp5FaKQmsgZkMQ3Acm5TQVPvr",
-   "8ykJ4foBp9enPyDHxWYMiodrpm9HYUaPP9ghEfcC1QKV",
-   "31XV4C2BTZrYJa7uCaRnh5unTEraVS5ZbV5KDFFZ6MXx",
-   "632eFG2GPwmm167KrPxWL85Lbbb9ygLov3jxw4JsWJPa",
-   "Ha6nA9La8vzXM92TyZUwrv8CUUF2iA65HgJneKDhWp1F",
-   "2o4XL8J1eF85VJmWc66MpgGzg8BJL3TNbAxq5F9kQoCS",
-   "CjCp9GWHeF2KedhRCveG2QwhVwsmHPqSDuDwSQrUVg3d",
-   "GKTxGHFwwMQ9QRihoTkMv2Z3KaRox8k5avBJLqeTnvG3",
-   "8qVxojBEKCGGc6Y7QD1HJb7yDyqHFV8RJFuukMsjSQ7c",
-   "EmC1PKfh2ETf3oj7RanmBge6iBfkP5YxC5EKxsCRkx4H",
-   "2UtcL6GceGekq9EU3W98CfAupuKh3udmD5PzKWCMAqzb",
-   "J6KAFoUWYL3VKBokpC9nPs9s8mFdSNPUBK14TN85xfWd",
-   "22usjmQHgBJ2EFK6rJpsRX4vtHqupR1h1ZmoPTDCFb1s",
-   "6pP3c4zfBPW9YpGhJJ1oNaeo4oNJezBjKUR69R18zXW4",
-   "3A1ftjHt4nDKQZzUtYeipqwnAZzkmW5o8knmwzRzFJcH",
-   "BAcrcjvrYxPVPy8UWVn4e9XPejLhhMQAZcBqpXECt725",
-   "EJg4o4wroN8zuvcbggHBkLbYim3qpnn2Pt6R9HERqjHU",
-   "FN3NGcmN7cptjXd7pd5MiU9ea3wyMNGi3FnHGMg6Fz8Z",
-   "BT3D9bd1oYh4T7xN9YAgEimjrpF6pJJMYnrioegH71dR",
-   "7urAX2cRRfaQiyrNHj5jp5FaKQmsgZkMQ3Acm5TQVPvr",
-   "8ykJ4foBp9enPyDHxWYMiodrpm9HYUaPP9ghEfcC1QKV",
-   "C7Q7arhYFkZQ7shho6T8jPSE7bdgrFW61nzao38vK3cB"
+   "Hgma8PdtywmVS8UneKAELsinS7gbWzbobxNTQXY6KrB6",
+   "GxBX3sEyx1Azz1f4k9ZW3ECaNktbRjbqmDhyYNYR1fVA",
+   "6y7Uw1deDdL5qM1TYwPzHWcKfz6mUDxp3r7ArWEnFT5p",
+   "3axWJTUf2Y44pYFvqyLgB4JWpQcLoGFhwYPUyNGq2HWv",
+   "8e67jzrBYvnSP1v2WhNfspAUjkEsR36rz5Us6m99kM4K",
+   "H9rW1gmgKZSwkp5UjcPthb6wJPfZXjfAaubL6L1iBsdH",
+   "Dh8M1kVbt7NSpE99XsW3xF6vGxmk1Mrnx84q5tTEsync",
+   "FLmTszbJ5xXGQZHZRATWKXVJgRBi887vySHCknt1dAAm",
+   "9UrSTqJoC6CXLq5UbWE1CQ7qJ7Eh7eE2xeVUJMjsWkgy",
+   "E1WsuPHEVzh9o8B6RVCsdemjqYoNFd8JfjfMFNFtaiYN",
+   "F5tHNhHyRY28wxy9HcRFdXd2bDUsCZESxanLiY3mqNSj",
+   "FiaK7qThjeUgdHS6zQMcJ9Npax3udBKFQs81cyrpy6WZ",
+   "8mM4z9nrnLBJ3MQRoPZmvBAqUFySSgg6Ph6aFirietbC",
+   "8hDNBXVURwniYCrJm3jnjjkdfz8KxJKis4Q98fqpGFo1",
+   "6pSJ51qVWZfmTzdyv1GRAH9Kgcxm4cQNwTv7Fip51Y2v",
+   "GW6dJyc8ahUiGeUDYfD15nDhaHLEetySyE2nN5rv6iim",
+   "9tEokSS8S6wvpNQx7qm59pgYGM8CR1t3ovGduXuWKkc7",
+   "hK44oqzSF6TaspjgS5ZePMVriJtX3dcgw2gJzTLgWjM",
+   "RG7VidaAq15nGbYNqtFn44T8LaeTxrWYStUASPa7Tex",
+   "g3L545aUGYMNC358CviW9mK6jfSNMmsepJY2JryiE65",
+   "6hCuCvYkQryS2yovLGfHKgnsmHWm6BBNNTHW8UXoWehm",
+   "5dvdTfNFGmVKHMDkuyoazC3mXRVmetvr2nD9jMNL5WBf",
+   "261p1QQ6YkVdoFWVF8NoXmYxPmVdhRVhBvWQiVmu4dsA",
+   "3UpPkXBd4gkNhaoam6DhsrrXCNrBeAXWQiYSnbyCzmeM",
+   "FY9LBtYFctjUMzAWpWtEBX9aqz1VwFtHVwL3R5EYeVt1",
+   "Hj2WkeL7jjdum16g1HcDfyCdL8aifcHHw1UnrzKedLLB",
+   "8RmAL2wqtsh4Vw5bC9Uk6B2eSyThGBxmC9sCBvBDLADQ",
+   "71x4mHgyQQ9NunocWs3bVtF1L7EyefuqQVJ2GdKf7XAZ",
+   "6Tjwoh1tcjpF55mbCTZMxe7HNNUnb5BzzewgkNuK1rJx",
+   "7wcuvyRSDokeJzbfvsKen5nHDkeBvwnD9bccWGjmbTdc",
+   "6LgTG3rh74U3Mh1NxcMxz3XLvZndXGv3wZFdEgpYdBES",
+   "2qxnSQfPN4pTFjeozwYU6ZTXijTb4JF1HUYqix7oiepj",
+   "4DGtAnTqZHo7V8iCq3DHqgVtRYmgMakvQ7uv7qh9dAGW",
+   "3zfQqHXo5NHQgqvYoH8dEkenKDEwhmK7nRURn32Yyfvk",
+   "k4M6vC2rk4UprAuLVY8hX1M5sMemH38GXC46RMRcHq5",
+   "ExaDVuxaHBvCd3iNjoTfm9Yv6qo5s25MGdmwNMyRVqPV",
+   "E5hc9u8Vm45aFdMeAVnDRuZZm53xpquMxBs9hWNjgszd",
+   "HK5P6Re1FwJrcFPLqSouhMaR298zfhfTPGnyVzS1VMAh",
+   "6pjG14WF9nt6RCGcZVBEGigEwtGfvndJ1vqfygEB2D8A",
+   "5uQYALFxEEwA7ewuDRiHbQrgdmFkb3safev3SWvQ677S",
+   "3UpPkXBd4gkNhaoam6DhsrrXCNrBeAXWQiYSnbyCzmeM",
+   "FY9LBtYFctjUMzAWpWtEBX9aqz1VwFtHVwL3R5EYeVt1",
+   "Hj2WkeL7jjdum16g1HcDfyCdL8aifcHHw1UnrzKedLLB",
+   "8RmAL2wqtsh4Vw5bC9Uk6B2eSyThGBxmC9sCBvBDLADQ",
+   "71x4mHgyQQ9NunocWs3bVtF1L7EyefuqQVJ2GdKf7XAZ",
+   "6Tjwoh1tcjpF55mbCTZMxe7HNNUnb5BzzewgkNuK1rJx",
+   "7wcuvyRSDokeJzbfvsKen5nHDkeBvwnD9bccWGjmbTdc",
+   "6LgTG3rh74U3Mh1NxcMxz3XLvZndXGv3wZFdEgpYdBES",
+   "2qxnSQfPN4pTFjeozwYU6ZTXijTb4JF1HUYqix7oiepj",
+   "4DGtAnTqZHo7V8iCq3DHqgVtRYmgMakvQ7uv7qh9dAGW",
+   "3zfQqHXo5NHQgqvYoH8dEkenKDEwhmK7nRURn32Yyfvk",
+   "4RmoqZq8X3aRCnyhLMkDdyTqQZ3SypjRvcm5HiAj1Uut",
+   "k4M6vC2rk4UprAuLVY8hX1M5sMemH38GXC46RMRcHq5",
+   "uUN8SF8zjC3jXxth2iFCfBndGX8R15xk2BKkfa6Tryr",
+   "ExaDVuxaHBvCd3iNjoTfm9Yv6qo5s25MGdmwNMyRVqPV",
+   "E5hc9u8Vm45aFdMeAVnDRuZZm53xpquMxBs9hWNjgszd",
+   "24b5jjtx7NcaTJSsCYeJWN7HLx7YTbxHWy6VJdcuP5vR",
+   "HK5P6Re1FwJrcFPLqSouhMaR298zfhfTPGnyVzS1VMAh",
+   "6pjG14WF9nt6RCGcZVBEGigEwtGfvndJ1vqfygEB2D8A",
+   "5uQYALFxEEwA7ewuDRiHbQrgdmFkb3safev3SWvQ677S"
   ],
   "survival": null
  },
@@ -845,14 +839,6 @@
     "rank": 8
    },
    {
-    "id": "data-availability",
-    "name": "Data Availability",
-    "market_cap": 4994263512.160735,
-    "market_cap_change_24h": 8.335231960923362,
-    "volume_24h": 660330631.4409623,
-    "rank": 11
-   },
-   {
     "id": "trading-card-rwa-platform",
     "name": "Trading Card RWA Platform",
     "market_cap": 169246970.0720556,
@@ -861,36 +847,44 @@
     "rank": 13
    },
    {
-    "id": "modular-blockchain",
-    "name": "Modular Blockchain",
-    "market_cap": 483019341.82792044,
-    "market_cap_change_24h": 5.619086589051083,
-    "volume_24h": 46299541.57134401,
-    "rank": 32
+    "id": "on-chain-gaming",
+    "name": "On-chain Gaming",
+    "market_cap": 165590022.29922685,
+    "market_cap_change_24h": 4.131448893089665,
+    "volume_24h": 10226880.855650382,
+    "rank": 63
    },
    {
-    "id": "bitcoin-layer-2",
-    "name": "Bitcoin Sidechains",
-    "market_cap": 858755277.4764751,
-    "market_cap_change_24h": 5.1024731392780245,
-    "volume_24h": 49944689.5242114,
-    "rank": 38
+    "id": "ip-meme",
+    "name": "IP Meme",
+    "market_cap": 474561206.685355,
+    "market_cap_change_24h": 4.083374329332382,
+    "volume_24h": 71150950.41698603,
+    "rank": 65
    },
    {
-    "id": "airdropped-tokens-by-nft-projects",
-    "name": "Airdropped Tokens by NFT Projects",
-    "market_cap": 438297192.05598915,
-    "market_cap_change_24h": 4.906471908383986,
-    "volume_24h": 72034202.37999684,
-    "rank": 42
+    "id": "ai-agents",
+    "name": "AI Agents",
+    "market_cap": 2801698734.0087852,
+    "market_cap_change_24h": 4.005705439650529,
+    "volume_24h": 239653253.75437513,
+    "rank": 69
    },
    {
-    "id": "sidechain",
-    "name": "SideChain",
-    "market_cap": 1123112234.3401086,
-    "market_cap_change_24h": 4.6484836271541266,
-    "volume_24h": 51325187.74617204,
-    "rank": 50
+    "id": "gaming-utility-token",
+    "name": "Gaming Utility Token",
+    "market_cap": 494355139.51800215,
+    "market_cap_change_24h": 3.7369491421063294,
+    "volume_24h": 88303848.03554624,
+    "rank": 81
+   },
+   {
+    "id": "artificial-intelligence",
+    "name": "Artificial Intelligence (AI)",
+    "market_cap": 17420106695.607174,
+    "market_cap_change_24h": 3.1770916758963192,
+    "volume_24h": 1508237164.4904053,
+    "rank": 94
    }
   ],
   "ranked_count": 203
@@ -898,76 +892,82 @@
  "dex_share": [
   {
    "dex": "pumpswap",
-   "volume_24h": 23965388.362542927,
-   "pools": 26,
-   "share_pct": 45.147729857617136
+   "volume_24h": 24032543.258356765,
+   "pools": 27,
+   "share_pct": 44.93610264746219
   },
   {
    "dex": "orca",
-   "volume_24h": 13674698.66138914,
+   "volume_24h": 13675930.07444004,
    "pools": 2,
-   "share_pct": 25.7613851989005
+   "share_pct": 25.571284362958952
   },
   {
    "dex": "meteora",
-   "volume_24h": 11334538.593123382,
+   "volume_24h": 11630864.77084611,
    "pools": 3,
-   "share_pct": 21.352822609079205
+   "share_pct": 21.74741672584963
   },
   {
    "dex": "raydium",
-   "volume_24h": 2992629.37168808,
+   "volume_24h": 2994893.113528235,
    "pools": 5,
-   "share_pct": 5.637731398007172
+   "share_pct": 5.5998577812144665
   },
   {
    "dex": "raydium-clmm",
-   "volume_24h": 983779.670824946,
+   "volume_24h": 988877.402266304,
    "pools": 1,
-   "share_pct": 1.853315212168226
+   "share_pct": 1.8490051583925766
   },
   {
    "dex": "meteora-damm-v2",
-   "volume_24h": 130958.032039591,
+   "volume_24h": 130969.708427,
    "pools": 1,
-   "share_pct": 0.24670820116771364
+   "share_pct": 0.24488745108312243
   },
   {
    "dex": "pump-fun",
-   "volume_24h": 163.239870262,
+   "volume_24h": 27256.7571989572,
    "pools": 1,
-   "share_pct": 0.00030752306005189377
+   "share_pct": 0.05096474501937677
+  },
+  {
+   "dex": "fluxbeam",
+   "volume_24h": 257.3149264121,
+   "pools": 1,
+   "share_pct": 0.0004811280196887873
   }
  ],
  "scatter": [
   {
    "symbol": "FARTCOIN",
-   "change_24h": 8.802,
-   "liquidity": 4868369.6228,
+   "change_24h": 8.23,
+   "liquidity": 4865796.0668,
    "dex": "raydium"
   },
   {
    "symbol": "TRUMP",
-   "change_24h": 37.472,
-   "liquidity": 4172052.4935,
+   "change_24h": 28.703,
+   "liquidity": 4052609.7433,
    "dex": "meteora"
   },
   {
    "symbol": "$WIF",
-   "change_24h": 1.37,
-   "liquidity": 4036037.5931,
+   "change_24h": 1.952,
+   "liquidity": 4047678.5983,
    "dex": "raydium"
   },
   {
    "symbol": "CARDS",
-   "change_24h": 6.451,
-   "liquidity": 3588063.9291,
+   "change_24h": 6.073,
+   "liquidity": 3585094.1569,
    "dex": "raydium-clmm"
   },
   {
    "symbol": "ZEC",
-   "change_24h": 9.615,
-   "liquidity": 3364856.0251,
+   "change_24h": 9.467,
+   "liquidity": 3377772.2894,
    "dex": "orca"
   },
   {
@@ -978,226 +978,238 @@
   },
   {
    "symbol": "USELESS",
-   "change_24h": 21.099,
-   "liquidity": 2712493.5305,
+   "change_24h": 21.88,
+   "liquidity": 2720660.8612,
    "dex": "raydium"
   },
   {
    "symbol": "TROLL",
-   "change_24h": 7.793,
-   "liquidity": 2025114.2026,
+   "change_24h": 6.415,
+   "liquidity": 2007642.6522,
    "dex": "pumpswap"
   },
   {
    "symbol": "CATE",
-   "change_24h": 8.689,
-   "liquidity": 1358871.7223,
+   "change_24h": 6.835,
+   "liquidity": 1353231.0689,
    "dex": "pumpswap"
   },
   {
    "symbol": "ACT",
-   "change_24h": 0.56,
-   "liquidity": 1028775.7656,
+   "change_24h": -0.962,
+   "liquidity": 1029323.8811,
    "dex": "raydium"
   },
   {
    "symbol": "STONK",
-   "change_24h": 27.782,
-   "liquidity": 1023876.8547,
+   "change_24h": 26.428,
+   "liquidity": 1022757.3565,
    "dex": "meteora"
   },
   {
    "symbol": "SI",
-   "change_24h": 38.452,
-   "liquidity": 438749.2158,
+   "change_24h": 42.242,
+   "liquidity": 442639.0049,
    "dex": "raydium"
   },
   {
    "symbol": "BATON",
-   "change_24h": 25.497,
-   "liquidity": 368190.8636,
+   "change_24h": 26.851,
+   "liquidity": 368614.7713,
    "dex": "pumpswap"
   },
   {
    "symbol": "MIHAO",
-   "change_24h": 10.499,
-   "liquidity": 293556.4577,
+   "change_24h": 10.604,
+   "liquidity": 293929.5922,
    "dex": "pumpswap"
   },
   {
    "symbol": "WOJAK",
-   "change_24h": -5.556,
-   "liquidity": 224553.8521,
+   "change_24h": -5.869,
+   "liquidity": 226197.6827,
    "dex": "pumpswap"
   },
   {
    "symbol": "JOB",
-   "change_24h": 64.827,
-   "liquidity": 214365.5488,
+   "change_24h": 67.586,
+   "liquidity": 211876.8691,
    "dex": "pumpswap"
   },
   {
    "symbol": "DCTY",
-   "change_24h": 3.286,
-   "liquidity": 151295.6497,
+   "change_24h": 4.08,
+   "liquidity": 151303.4118,
    "dex": "pumpswap"
   },
   {
    "symbol": "FIGHT",
-   "change_24h": -32.279,
-   "liquidity": 140678.9319,
+   "change_24h": -31.465,
+   "liquidity": 139143.743,
    "dex": "meteora"
   },
   {
    "symbol": "PUMPCHAN",
    "change_24h": -50.0,
-   "liquidity": 126008.6996,
+   "liquidity": 126927.0888,
+   "dex": "pumpswap"
+  },
+  {
+   "symbol": "EMMA",
+   "change_24h": 32.992,
+   "liquidity": 114431.1999,
+   "dex": "fluxbeam"
+  },
+  {
+   "symbol": "POIS",
+   "change_24h": 68.631,
+   "liquidity": 97565.7045,
+   "dex": "pumpswap"
+  },
+  {
+   "symbol": "MOONBOY",
+   "change_24h": -1.945,
+   "liquidity": 86521.4513,
    "dex": "pumpswap"
   },
   {
    "symbol": "SICLA",
    "change_24h": 200.0,
-   "liquidity": 101067.0568,
-   "dex": "pumpswap"
-  },
-  {
-   "symbol": "POIS",
-   "change_24h": 73.898,
-   "liquidity": 98849.3826,
-   "dex": "pumpswap"
-  },
-  {
-   "symbol": "MOONBOY",
-   "change_24h": -0.027,
-   "liquidity": 87070.4533,
-   "dex": "pumpswap"
-  },
-  {
-   "symbol": "GROKTIMUS",
-   "change_24h": -27.088,
-   "liquidity": 75627.6221,
+   "liquidity": 85872.9693,
    "dex": "pumpswap"
   },
   {
    "symbol": "FIONA",
-   "change_24h": -16.922,
-   "liquidity": 73076.2583,
+   "change_24h": -22.072,
+   "liquidity": 73413.7082,
    "dex": "pumpswap"
   },
   {
    "symbol": "JIMMY",
-   "change_24h": -26.324,
-   "liquidity": 66919.1681,
+   "change_24h": -24.682,
+   "liquidity": 67060.9626,
+   "dex": "pumpswap"
+  },
+  {
+   "symbol": "GROKTIMUS",
+   "change_24h": -40.303,
+   "liquidity": 66594.8881,
    "dex": "pumpswap"
   },
   {
    "symbol": "INFINITE",
-   "change_24h": 5.554,
-   "liquidity": 61867.5674,
+   "change_24h": 1.626,
+   "liquidity": 63346.2844,
    "dex": "pumpswap"
   },
   {
    "symbol": "SIDOOR",
-   "change_24h": -31.347,
-   "liquidity": 55268.8623,
+   "change_24h": -31.259,
+   "liquidity": 55584.2298,
    "dex": "meteora-damm-v2"
   },
   {
    "symbol": "WINSTON",
    "change_24h": 200.0,
-   "liquidity": 28132.5967,
+   "liquidity": 28772.1803,
    "dex": "pumpswap"
   },
   {
    "symbol": "GEEG",
-   "change_24h": 200.0,
-   "liquidity": 23217.249,
+   "change_24h": 165.094,
+   "liquidity": 22331.5632,
    "dex": "pumpswap"
   },
   {
    "symbol": "PQC",
-   "change_24h": -38.515,
-   "liquidity": 21866.7117,
+   "change_24h": -47.537,
+   "liquidity": 21643.7671,
+   "dex": "pumpswap"
+  },
+  {
+   "symbol": "FORTFINITE",
+   "change_24h": 31.352,
+   "liquidity": 21628.2281,
    "dex": "pumpswap"
   },
   {
    "symbol": "XRP1000",
-   "change_24h": -46.246,
-   "liquidity": 21408.6576,
+   "change_24h": -47.616,
+   "liquidity": 21547.3033,
    "dex": "pumpswap"
   },
   {
    "symbol": "FORTNITE2",
    "change_24h": -50.0,
-   "liquidity": 16387.9816,
+   "liquidity": 16505.9186,
    "dex": "pumpswap"
   },
   {
    "symbol": "LMSM",
-   "change_24h": 36.151,
-   "liquidity": 15274.9823,
+   "change_24h": 25.373,
+   "liquidity": 13783.0939,
    "dex": "pumpswap"
   },
   {
    "symbol": "PORK",
-   "change_24h": 6.175,
-   "liquidity": 13299.65,
+   "change_24h": 6.824,
+   "liquidity": 13720.7633,
    "dex": "pumpswap"
   },
   {
    "symbol": "XORA",
-   "change_24h": 47.268,
-   "liquidity": 13287.6034,
+   "change_24h": 38.366,
+   "liquidity": 12783.3471,
    "dex": "pumpswap"
   },
   {
-   "symbol": "GROKTIMUS",
-   "change_24h": 12.498,
-   "liquidity": 12360.8061,
+   "symbol": "MICHAEL",
+   "change_24h": -34.093,
+   "liquidity": 11907.4948,
    "dex": "pumpswap"
   },
   {
    "symbol": "KRUSTY",
-   "change_24h": -10.068,
-   "liquidity": 11900.874,
+   "change_24h": -13.744,
+   "liquidity": 11532.3787,
    "dex": "pumpswap"
   },
   {
    "symbol": "BULLY",
    "change_24h": -50.0,
-   "liquidity": 7392.4559,
+   "liquidity": 7427.6863,
    "dex": "pumpswap"
   },
   {
-   "symbol": "$LA BEAST",
+   "symbol": "ALFRED",
    "change_24h": 200.0,
-   "liquidity": 5392.6094,
+   "liquidity": 5714.1429,
    "dex": "pump-fun"
   }
  ],
  "insights": [
-  "Breadth is risk-on: 26 of 39 tracked Solana long-tail tokens rose over 24h (67% advancers, median +6.5%), with $33.83M of tracked liquidity turning over $53.08M in 24h volume.",
-  "The day's strongest liquid mover is WINSTON (+2237.0% on $28,133 of liquidity, pumpswap); the weakest is PUMPCHAN (-89.9%).",
-  "60 pools launched in the last 24h; pump-fun hosted the most (55). Median launch liquidity is $1,739 \u2014 most new pools start thin, which is why the movers table applies a liquidity floor.",
+  "Breadth is risk-on: 26 of 41 tracked Solana long-tail tokens rose over 24h (63% advancers, median +6.4%), with $33.82M of tracked liquidity turning over $53.48M in 24h volume.",
+  "The day's strongest liquid mover is WINSTON (+2407.8% on $28,772 of liquidity, pumpswap); the weakest is PUMPCHAN (-89.8%).",
+  "60 pools launched in the last 24h; pump-fun hosted the most (53). Median launch liquidity is $1,747 \u2014 most new pools start thin, which is why the movers table applies a liquidity floor.",
   "Category rotation: PolitiFi leads 24h market-cap growth at +41.2% among categories above $100M; TimeFi trails at -19.7%.",
-  "pumpswap captured 45% of tracked 24h DEX volume ($23.97M across 26 tracked pools).",
-  "Spotlight: the deepest new pool, GROKTIMUS ($12,361 on pumpswap), has its mint authority renounced \u2014 verified directly on Solana RPC, not just from market data."
+  "pumpswap captured 45% of tracked 24h DEX volume ($24.03M across 27 tracked pools).",
+  "Spotlight: the deepest new pool, EMMA ($114,431 on fluxbeam), has its mint authority renounced \u2014 verified directly on Solana RPC, not just from market data."
  ],
  "x_thread": [
-  "Solana long-tail daily \u2014 2026-12-01 \ud83e\uddf5\n26/39 tracked tokens green in 24h \u00b7 median +6.5% \u00b7 $53.08M volume. Data by CoinGecko API.",
-  "Top movers (liquidity \u2265$10k):\n\u2022 WINSTON +2237.0% \u00b7 liq $28,133\n\u2022 SICLA +422.0% \u00b7 liq $101,067\n\u2022 GEEG +202.8% \u00b7 liq $23,217\n\u2022 POIS +73.9% \u00b7 liq $98,849",
-  "New launches: 60 pools in 24h, most on pump-fun (55). Median launch liquidity $1,739.",
+  "Solana long-tail daily \u2014 2026-12-01 \ud83e\uddf5\n26/41 tracked tokens green in 24h \u00b7 median +6.4% \u00b7 $53.48M volume. Data by CoinGecko API.",
+  "Top movers (liquidity \u2265$10k):\n\u2022 WINSTON +2407.8% \u00b7 liq $28,772\n\u2022 SICLA +283.6% \u00b7 liq $85,873\n\u2022 GEEG +165.1% \u00b7 liq $22,332\n\u2022 POIS +68.6% \u00b7 liq $97,566",
+  "New launches: 60 pools in 24h, most on pump-fun (53). Median launch liquidity $1,747.",
   "Rotation: PolitiFi leads categories at +41.2% (24h mcap).",
   "Full briefing with charts + methodology: witty-owl-29.github.io/longtail-daily\nData by CoinGecko API \u00b7 not financial advice."
  ],
  "spotlight": {
-  "symbol": "GROKTIMUS",
-  "pool": "BAcrcjvrYxPVPy8UWVn4e9XPejLhhMQAZcBqpXECt725",
-  "dex": "pumpswap",
-  "liquidity": 12360.8061,
+  "symbol": "EMMA",
+  "pool": "E5hc9u8Vm45aFdMeAVnDRuZZm53xpquMxBs9hWNjgszd",
+  "dex": "fluxbeam",
+  "liquidity": 114431.1999,
   "mint_authority": null,
   "freeze_authority": null,
-  "fetched_at": "2026-12-01T16:51:34Z",
+  "fetched_at": "2026-12-01T16:55:50Z",
   "rpc_ok": true
  }
 }

@@ -148,11 +148,12 @@ def category_rotation(categories: list[dict], top_n: int = 8, bottom_n: int = 5)
         and c["market_cap_change_24h"] is not None
     ]
     ranked = sorted(eligible, key=lambda c: c["market_cap_change_24h"], reverse=True)
-    watch_names = ("solana", "ai", "depin", "rwa", "payment", "meme", "gaming")
+    import re
+
+    watch_re = re.compile(r"solana|\bai\b|artificial|depin|\brwa\b|real world|payment|meme|gaming|gamefi")
     watch = []
     for i, c in enumerate(ranked):
-        low = c["name"].lower()
-        if any(w in low for w in watch_names):
+        if watch_re.search(c["name"].lower()):
             watch.append({**c, "rank": i + 1})
     return {
         "top": ranked[:top_n],

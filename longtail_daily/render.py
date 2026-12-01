@@ -51,7 +51,7 @@ def rotation_chart(top: list[dict], bottom: list[dict], width: int = 720) -> str
     max_abs = max(abs(c["market_cap_change_24h"] or 0) for c in rows) or 1.0
     row_h, label_w = 26, 230
     mid = label_w + (width - label_w) / 2
-    scale = (width - label_w) / 2 / max_abs
+    scale = (width - label_w) / 2 / max_abs * 0.82  # headroom for value labels
     parts = [f'<line x1="{mid}" y1="0" x2="{mid}" y2="{row_h * len(rows)}" stroke="{GREY}" stroke-dasharray="3 3"/>']
     for i, c in enumerate(rows):
         v = c["market_cap_change_24h"] or 0
